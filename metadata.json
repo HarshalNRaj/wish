@@ -1,0 +1,6 @@
+{
+  "name": "The 12:00 Time Capsule",
+  "description": "A midnight New Year 2027 friendship constellation and personalized letter capsule featuring Dimpu's profile and letter from Harshal N Raj.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
